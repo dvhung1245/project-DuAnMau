@@ -1,0 +1,105 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Layout chung */
+body {
+    background-color: #f3f4f6;
+}
+
+/* Wrapper chứa toàn bộ */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #d35400; /* cam đất đậm */
+    padding-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    border-right: none;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #fff3e0; /* be nhạt */
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #e67e22; /* cam sáng hơn */
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #1a2b4c;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header a {
+    color: #fbbf24;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+/* Nội dung chính */
+.content {
+    margin-left: 250px;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+/* Box thống kê */
+.stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stats .card {
+    background: white;
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stats .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.stats .card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.stats .card p {
+    font-size: 14px;
+    color: #555;
+}
